@@ -1,11 +1,11 @@
-baseURL = 'https://blog.kazam.io'
+baseURL = 'https://kiratsune.fun'
 languageCode = 'en-us'
 title = 'wooper blog'
 theme = 'risotto'
 
 # Copied from the example site
-author = "Kaz Bishop"
-copyright = "© 2024 Kaz Bishop"
+author = "Kira Bishop"
+copyright = "© 2024 Kira Bishop"
 paginate = 3
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
